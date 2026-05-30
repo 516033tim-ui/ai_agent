@@ -1,0 +1,176 @@
+# 由 https://www.toptal.com/developers/gitignore/api/python 創建
+# 編輯網址：https://www.toptal.com/developers/gitignore?templates=python
+
+＃＃＃ Python ＃＃＃
+# 位元組編譯/最佳化/DLL 文件
+__pycache__/
+*.py[程式碼]
+*$py.class
+
+# C 擴充
+*。所以
+
+# 分銷/包裝
+。 Python
+建造/
+發育卵子/
+分發/
+下載/
+雞蛋/
+.eggs/
+lib/
+lib64/
+部分/
+sdist/
+var/
+車輪/
+分享/python-wheels/
+*.egg-info/
+.installed.cfg
+*。蛋
+顯現
+
+# PyInstaller
+通常，這些檔案是由 Python 腳本根據範本寫入的。
+# 在 PyInstaller 建構 exe 之前，以便將日期/其他資訊注入其中。
+*。顯現
+*.spec
+
+# 安裝程式日誌
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 單元測試/覆蓋率報告
+htmlcov/
+.tox/
+.nox/
+覆蓋範圍
+覆蓋範圍*
+.快取
+nosetests.xml
+coverage.xml
+*。覆蓋
+*.py，封面
+。假設/
+.pytest_cache/
+覆蓋/
+
+# 翻譯
+*.mo
+*。鍋
+
+# Django 相關內容：
+*.紀錄
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask 相關內容：
+實例/
+.webassets-cache
+
+# Scrapy 相關內容：
+.scrapy
+
+# 斯芬克斯文檔
+文檔/_build/
+
+# PyBuilder
+.pybuilder/
+目標/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+# 對於程式庫或套件，您可能需要忽略這些文件，因為程式碼位於
+# 旨在在多種環境中運作；否則，請將其檢入：
+# .python-version
+
+# pipenv
+根據 pypa/pipenv#598，建議將 Pipfile.lock 納入版本控制。
+但是，在協作的情況下，如果存在平台特定的依賴項或依賴關係
+由於缺乏跨平台支持，pipenv 可能會安裝無法正常工作或無法正常運作的依賴項。
+# 安裝所有必要的依賴項。
+#Pipfile.lock
+
+#詩歌
+與 Pipfile.lock 類似，通常建議將 poetry.lock 納入版本控制。
+# 這對於二進位套件尤其適用，以確保可復現性，而且更加…
+# 庫中經常被忽略。
+# https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+#poetry.lock
+
+# pdm
+與 Pipfile.lock 類似，通常建議將 pdm.lock 納入版本控制。
+#pdm.lock
+# pdm 將專案範圍的設定儲存在 .pdm.toml 檔案中，但建議不要包含該檔案。
+# 在版本控制中。
+# https://pdm.fming.dev/#use-with-ide
+.pdm.toml
+
+# PEP 582；例如 github.com/David-OConnor/pyflow 和 github.com/pdm-project/pdm 都使用了該規格。
+__pypackages__/
+
+#芹菜類
+芹菜節拍時間表
+celerybeat.pid
+
+# SageMath 解析文件
+*.sage.py
+
+# 環境
+.env
+.venv
+環境/
+虛擬環境/
+環境/
+env.bak/
+venv.bak/
+
+# Spyder 項目設置
+.spyderproject
+.spyproject
+
+# 繩索項目設置
+.ropeproject
+
+# mkdocs 文檔
+/地點
+.env
+#我的
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre 類型檢查器
+.pyre/
+
+# pytype 靜態類型分析器
+.pytype/
+
+# Cython調試符號
+cython_debug/
+
+# PyCharm
+JetBrains 獨特的範本保存在單獨的 JetBrains.gitignore 檔案中。
+# 可在 https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore 找到
+# 可以新增到全域 .gitignore 文件，也可以合併到此文件中。對於更徹底的方案，請執行以下操作。
+# 選項（不建議）您可以取消註釋以下內容以忽略整個 idea 資料夾。
+＃。主意/
+
+### Python補丁 ###
+# Poetry 本機設定檔 - https://python-poetry.org/docs/configuration/#local-configuration
+poetry.toml
+
+# 粗糙
+.ruff_cache/
+
+# LSP設定檔
+pyrightconfig.json
+
+# https://www.toptal.com/developers/gitignore/api/python 結束
